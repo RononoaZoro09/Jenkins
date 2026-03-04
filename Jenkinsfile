@@ -8,7 +8,7 @@ pipeline {
     }
     environment {
         REPO_URL = 'https://github.com/malkiAbdelhamid/book-app.git'
-        BRANCH  = 'master'
+        BRANCH  = 'main'
         IMAGE_NAME= 'book-application'
         CONTAINER_NAME = 'book-app-container'
         EXTERNAL_PORT = '3000'
